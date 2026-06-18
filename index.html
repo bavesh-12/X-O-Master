@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>X-O Master — Tic-Tac-Toe</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1>X-O <span class="accent">Master</span></h1>
+      <p class="subtitle">Unbeatable AI · Minimax Engine</p>
+    </header>
+
+    <section class="setup card" id="setup">
+      <h2>Choose Your Side</h2>
+      <div class="symbol-picker">
+        <button type="button" class="symbol-btn selected" data-symbol="X">
+          <span class="sym">X</span>
+          <span class="sym-label">You play X</span>
+        </button>
+        <button type="button" class="symbol-btn" data-symbol="O">
+          <span class="sym">O</span>
+          <span class="sym-label">You play O</span>
+        </button>
+      </div>
+      <button type="button" class="btn-start" id="start-game">Start Game</button>
+    </section>
+
+    <section class="game-area hidden" id="game-area">
+      <div class="scoreboard">
+        <div class="score-item player">
+          <span class="score-label">You</span>
+          <span class="score-value" id="score-player">0</span>
+        </div>
+        <div class="score-item draw">
+          <span class="score-label">Draws</span>
+          <span class="score-value" id="score-draw">0</span>
+        </div>
+        <div class="score-item ai">
+          <span class="score-label">AI</span>
+          <span class="score-value" id="score-ai">0</span>
+        </div>
+      </div>
+
+      <div class="status" id="status">Your turn</div>
+
+      <div class="board" id="board">
+        <button type="button" class="cell" data-index="0"></button>
+        <button type="button" class="cell" data-index="1"></button>
+        <button type="button" class="cell" data-index="2"></button>
+        <button type="button" class="cell" data-index="3"></button>
+        <button type="button" class="cell" data-index="4"></button>
+        <button type="button" class="cell" data-index="5"></button>
+        <button type="button" class="cell" data-index="6"></button>
+        <button type="button" class="cell" data-index="7"></button>
+        <button type="button" class="cell" data-index="8"></button>
+      </div>
+
+      <div class="controls">
+        <button type="button" class="btn-secondary" id="new-round">New Round</button>
+        <button type="button" class="btn-secondary" id="reset-scores">Reset Scores</button>
+        <button type="button" class="btn-secondary" id="change-side">Change Side</button>
+      </div>
+    </section>
+
+    <div class="overlay hidden" id="overlay">
+      <div class="overlay-content" id="overlay-content">
+        <div class="overlay-icon" id="overlay-icon"></div>
+        <h2 id="overlay-title"></h2>
+        <p id="overlay-message"></p>
+        <button type="button" class="btn-start" id="overlay-btn">Play Again</button>
+      </div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
